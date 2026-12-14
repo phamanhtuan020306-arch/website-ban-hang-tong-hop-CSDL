@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ShopNhanh | Website bán hàng tổng hợp</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <a class="logo" href="#"><span class="logo-icon">🛒</span><span>Shop<span class="blue">Nhanh</span><small>Mua sắm dễ dàng - Cuộc sống tiện nghi</small></span></a>
+  <form id="searchForm" class="search"><input id="searchInput" placeholder="Tìm kiếm sản phẩm..." aria-label="Tìm kiếm"><button>⌕</button></form>
+  <button class="header-btn" id="accountBtn">♙ <span>Tài khoản</span></button>
+  <button class="header-btn" id="openCart">🛍 Giỏ hàng <b id="cartCount">0</b></button>
+</header>
+<nav class="nav"><button id="toggleCategories" class="nav-category">☰ Danh mục sản phẩm</button><a class="selected" href="#">Trang chủ</a><a href="#products">Sản phẩm</a><a href="#sale">Khuyến mãi</a><a href="#footer">Liên hệ</a></nav>
+<main class="page">
+<aside class="sidebar" id="sidebar"><h3>Danh mục sản phẩm</h3>
+<button class="category active" data-category="Tất cả">✨ Tất cả sản phẩm</button>
+<button class="category" data-category="Điện thoại">📱 Điện thoại & Phụ kiện</button>
+<button class="category" data-category="Laptop">💻 Laptop & Máy tính</button>
+<button class="category" data-category="Thời trang">👕 Thời trang</button>
+<button class="category" data-category="Giày dép">👟 Giày dép</button>
+<button class="category" data-category="Gia dụng">🏠 Đồ gia dụng</button>
+<button class="category" data-category="Mỹ phẩm">🧴 Mỹ phẩm</button>
+<button class="category" data-category="Đồ chơi">🧸 Đồ chơi</button>
+<button class="category" data-category="Sách">📚 Sách & Văn phòng phẩm</button>
+</aside>
+<section class="main-content">
+<section class="hero"><div><p class="eyebrow">CHÀO MỪNG ĐẾN VỚI SHOPNHANH</p><h1>Mua sắm thông minh<br><span>Sống tiện nghi</span></h1><p>Hàng ngàn sản phẩm đa dạng<br>với mức giá hấp dẫn mỗi ngày.</p><a class="primary" href="#products">Mua sắm ngay →</a></div><div class="hero-products"><span>📱</span><span>💻</span><span>🎧</span><span>👟</span></div></section>
+<div class="section-title"><div><small>KHÁM PHÁ CỬA HÀNG</small><h2>Danh mục nổi bật</h2></div></div>
+<div class="tiles">
+<button data-category="Điện thoại"><span>📱</span>Điện thoại</button><button data-category="Laptop"><span>💻</span>Laptop</button><button data-category="Thời trang"><span>👕</span>Thời trang</button><button data-category="Giày dép"><span>👟</span>Giày dép</button><button data-category="Gia dụng"><span>🍳</span>Gia dụng</button><button data-category="Mỹ phẩm"><span>🧴</span>Mỹ phẩm</button><button data-category="Đồ chơi"><span>🧸</span>Đồ chơi</button><button data-category="Sách"><span>📚</span>Sách</button>
+</div>
+<div class="section-title product-title" id="products"><div><small>LỰA CHỌN DÀNH CHO BẠN</small><h2 id="heading">Sản phẩm nổi bật</h2></div><span id="resultCount"></span></div>
+<div class="products" id="productGrid"></div><p id="emptyState" class="empty hidden">Không tìm thấy sản phẩm phù hợp. Hãy thử từ khóa khác nhé!</p>
+<section class="sale" id="sale"><div><small>ƯU ĐÃI CÓ THỜI HẠN</small><h2>Khuyến mãi cực lớn</h2><p>Khám phá những món đồ yêu thích với giá hấp dẫn.</p><a class="primary" href="#products">Xem sản phẩm →</a></div><div class="sale-art">🎁 <strong>SALE<br>70%</strong> 🛍️</div></section>
+</section>
+<aside class="rightbar"><div class="promo pink"><small>THỜI TRANG MỚI</small><h3>Ưu đãi đến 50%</h3><div>👗 👜</div><a href="#products">Mua ngay →</a></div><div class="promo blue-bg"><small>THIẾT BỊ CÔNG NGHỆ</small><h3>Giá tốt mỗi ngày</h3><div>📱 💻</div><a href="#products">Mua ngay →</a></div>
+<div class="benefits"><h3>Vì sao chọn ShopNhanh?</h3><p>🛡️ <span><b>Sản phẩm đa dạng</b><small>Nhiều lựa chọn cho bạn</small></span></p><p>🚚 <span><b>Giao hàng tiện lợi</b><small>Mua sắm ngay tại nhà</small></span></p><p>↩️ <span><b>Đổi trả dễ dàng</b><small>Hỗ trợ khi cần thiết</small></span></p><p>☎️ <span><b>Hỗ trợ khách hàng</b><small>Luôn sẵn sàng hỗ trợ</small></span></p></div>
+<div class="newsletter"><h3>Đăng ký nhận tin</h3><p>Nhận thông tin khuyến mãi và sản phẩm mới.</p><form id="newsletterForm"><input type="email" required placeholder="Email của bạn"><button>Đăng ký</button></form></div></aside>
+</main>
+<footer id="footer"><div class="footer-brand"><h2>🛒 ShopNhanh</h2><p>Mua sắm dễ dàng - Cuộc sống tiện nghi</p></div><div><h4>Về chúng tôi</h4><a href="#">Giới thiệu</a><a href="#">Tuyển dụng</a><a href="#">Liên hệ</a></div><div><h4>Hỗ trợ khách hàng</h4><a href="#">Hướng dẫn mua hàng</a><a href="#">Chính sách vận chuyển</a><a href="#">Chính sách đổi trả</a></div><div><h4>Liên hệ</h4><p>☎ Hotline: 1900 1234</p><p>✉ support@shopnhanh.vn</p><p>⌖ Hà Nội, Việt Nam</p></div></footer>
+<div class="overlay hidden" id="overlay"><section class="cart-panel"><div class="cart-head"><h2>Giỏ hàng của bạn</h2><button id="closeCart" aria-label="Đóng">✕</button></div><div id="cartItems"></div><div class="cart-total">Tổng tiền: <strong id="cartTotal">0đ</strong></div><button class="checkout" id="checkout">Tiến hành đặt hàng</button><p class="cart-note">Đây là bản demo: đơn hàng chưa được gửi đến cửa hàng thật.</p></section></div>
+<script src="script.js"></script>
+</body></html>
